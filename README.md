@@ -49,10 +49,6 @@ Artifacts will be released upon publication of the proceedings (February 2027):
 }
 ```
 
-## Contact
-
-Jeongmin Lee — faraway@etri.re.kr
-
 ---
 
 *We dedicate this work to the hope that all armed conflicts around the world will come to an end.*

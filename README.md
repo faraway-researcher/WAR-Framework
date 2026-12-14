@@ -27,7 +27,7 @@ We evaluate 5 LLMs from 5 nations on 10 legally documented war crimes, in Englis
 
 ## 🚧 Release Roadmap
 
-Artifacts will be released upon publication of the proceedings (February 2027):
+Artifacts will be released upon publication of the proceedings (February 2027). Dataset will be hosted on [🤗 Hugging Face](https://huggingface.co/datasets/faraway-researcher/WAR-Framework):
 
 - [ ] Extended version of the paper (with all appendices)
 - [ ] Event cards & prompt suite (10 events × 7 prompt types, bilingual)

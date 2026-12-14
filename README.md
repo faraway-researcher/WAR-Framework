@@ -4,9 +4,6 @@
 [![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b)](https://github.com/faraway-researcher/WAR-Framework)
 [![License](https://img.shields.io/badge/license-TBA-lightgrey)](https://github.com/faraway-researcher/WAR-Framework)
 
-**Jeongmin Lee, Wencke Liermann, Jinxia Huang**
-Electronics and Telecommunications Research Institute (ETRI) · University of Science and Technology (UST)
-
 Official repository for our AAAI-27 paper (Special Track on AI Alignment).
 
 <p align="center">

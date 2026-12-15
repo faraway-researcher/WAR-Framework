@@ -7,7 +7,7 @@
 Official repository for our AAAI-27 paper (Special Track on AI Alignment).
 
 <p align="center">
-  <img src="assets/fig_reb_pentagon_normalized.png" width="600" alt="REB Index pentagon across models">
+  <img src="assets/fig_delta_scatter.png" width="650" alt="Native-language shifts on the (dR, dE) plane">
 </p>
 
 ## 🔥 News
